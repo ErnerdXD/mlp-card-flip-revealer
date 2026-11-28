@@ -4,18 +4,37 @@ A small Python + Tkinter helper for the Roblox game [My Little Pony Card Opening
 When a card turns face-up, it captures the card and keeps it in a live viewer, so you
 can follow the board and find matching pairs. Matching cards get the same background colour.
 
-## Quick Start (10 seconds)
+## Quick Start (no coding knowledge needed)
 
-1. Install [Python](https://www.python.org/downloads/) (tick **Add Python to PATH**).
-2. Open **Command Prompt**, paste this one line, and press Enter:
+Windows only. No GitHub account needed.
+
+**Step 1: Open Command Prompt.** Press the Windows key, type `cmd`, press Enter.
+
+**Step 2: Install Python** (skip if you already have it). Paste this and press Enter:
+
+```
+winget install -e --id Python.Python.3.12
+```
+
+Then **close the black window and open Command Prompt again** (this is important).
+If `winget` doesn't work, install Python from [python.org](https://www.python.org/downloads/) and tick **Add Python to PATH**.
+
+**Step 3: Run the tool.** Paste this one line and press Enter. It downloads everything, installs the libraries and starts the tool:
 
 ```
 powershell -c "iwr https://github.com/ErnerdXD/mlp-card-flip-revealer/archive/refs/heads/main.zip -OutFile mlp.zip; Expand-Archive mlp.zip . -Force; cd mlp-card-flip-revealer-main; python -m pip install -q -r requirements.txt; python cards.py"
 ```
 
-3. Put Roblox in windowed mode, drag a box around the cards, and play.
+**Step 4:** Put Roblox in windowed mode, drag a box around all the cards, and play.
 
-Next time, just run `cd mlp-card-flip-revealer-main` then `python cards.py`, or double-click `start.bat` in that folder.
+Next time, open Command Prompt and run:
+
+```
+cd mlp-card-flip-revealer-main
+python cards.py
+```
+
+(or just double-click `start.bat` inside that folder).
 
 ## Demo
 
