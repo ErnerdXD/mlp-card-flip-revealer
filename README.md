@@ -6,8 +6,7 @@ can follow the board and find matching pairs. Matching cards get the same backgr
 
 ## Demo
 
-<!-- Drag your video file into this README while editing on github.com.
-     GitHub will upload it and insert a link here. Replace this line with it. -->
+[▶ Watch the demo video](demo.mp4)
 
 ## Features
 
