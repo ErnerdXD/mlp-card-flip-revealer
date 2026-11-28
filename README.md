@@ -6,7 +6,9 @@ can follow the board and find matching pairs. Matching cards get the same backgr
 
 ## Demo
 
-[▶ Watch the demo video](demo.mp4)
+![Demo](demo.gif)
+
+[▶ Watch the full demo video](demo.mp4)
 
 ## Features
 
