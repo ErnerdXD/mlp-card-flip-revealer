@@ -7,9 +7,15 @@ can follow the board and find matching pairs. Matching cards get the same backgr
 ## Quick Start (10 seconds)
 
 1. Install [Python](https://www.python.org/downloads/) (tick **Add Python to PATH**).
-2. Download this repo: **Code → Download ZIP**, then unzip it.
-3. Double-click **`start.bat`**. It installs everything and launches the tool.
-4. Put Roblox in windowed mode, drag a box around the cards, and play.
+2. Open **Command Prompt**, paste this one line, and press Enter:
+
+```
+powershell -c "iwr https://github.com/ErnerdXD/mlp-card-flip-revealer/archive/refs/heads/main.zip -OutFile mlp.zip; Expand-Archive mlp.zip . -Force; cd mlp-card-flip-revealer-main; python -m pip install -q -r requirements.txt; python cards.py"
+```
+
+3. Put Roblox in windowed mode, drag a box around the cards, and play.
+
+Next time, just run `cd mlp-card-flip-revealer-main` then `python cards.py`, or double-click `start.bat` in that folder.
 
 ## Demo
 
