@@ -4,6 +4,13 @@ A small Python + Tkinter helper for the Roblox game [My Little Pony Card Opening
 When a card turns face-up, it captures the card and keeps it in a live viewer, so you
 can follow the board and find matching pairs. Matching cards get the same background colour.
 
+## Quick Start (10 seconds)
+
+1. Install [Python](https://www.python.org/downloads/) (tick **Add Python to PATH**).
+2. Download this repo: **Code → Download ZIP**, then unzip it.
+3. Double-click **`start.bat`**. It installs everything and launches the tool.
+4. Put Roblox in windowed mode, drag a box around the cards, and play.
+
 ## Demo
 
 ![Demo](demo.gif)
